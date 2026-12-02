@@ -1,11 +1,9 @@
 module github.com/mufti-shiddiq/mysql-benchmark
 
-go 1.24.0
-
-toolchain go1.24.3
+go 1.25.0
 
 require (
-	github.com/go-sql-driver/mysql v1.10.0
+	github.com/go-sql-driver/mysql v1.11.0
 	golang.org/x/term v0.33.0
 )
 
